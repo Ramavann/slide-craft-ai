@@ -1,0 +1,7 @@
+outputs/
+*.pptx
+!md2pptx/
+__pycache__/
+*.pyc
+.env
+test_output.pptx
